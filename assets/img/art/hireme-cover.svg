@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="hireTitle hireDesc">
+  <title id="hireTitle">HireMe product illustration</title>
+  <desc id="hireDesc">Abstract resume cards, candidate profiles and matching checks in warm paper, deep indigo, coral and gold.</desc>
+  <defs>
+    <linearGradient id="hireBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0E6D4"/>
+      <stop offset="1" stop-color="#E5D8C2"/>
+    </linearGradient>
+    <radialGradient id="hireBlob" cx="0.82" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#2C5160"/>
+      <stop offset="1" stop-color="#223D49"/>
+    </radialGradient>
+    <radialGradient id="hireCoral" cx="0.15" cy="0.15" r="0.5">
+      <stop offset="0" stop-color="#D95B43" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#D95B43" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hireDots" width="38" height="38" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#171512" opacity="0.10"/>
+    </pattern>
+    <filter id="hireShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#3B2C1C" flood-opacity="0.24"/>
+    </filter>
+    <filter id="hireChipShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#12100D" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#hireBg)"/>
+  <rect width="1600" height="1000" fill="url(#hireCoral)"/>
+  <rect width="1600" height="1000" fill="url(#hireDots)"/>
+
+  <!-- big indigo field on the right -->
+  <path d="M935 0 H1600 V1000 H820 C 1010 790 1076 420 935 0 Z" fill="#223D49"/>
+  <path d="M1030 0 H1600 V1000 H930 C 1110 780 1166 430 1030 0 Z" fill="#1B333E" opacity="0.55"/>
+  <circle cx="1300" cy="310" r="210" fill="none" stroke="#F5EFE4" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="4 16"/>
+  <circle cx="1300" cy="310" r="280" fill="none" stroke="#F5EFE4" stroke-opacity="0.07" stroke-width="2"/>
+
+  <!-- decorative shapes -->
+  <circle cx="170" cy="160" r="74" fill="#D95B43"/>
+  <circle cx="170" cy="160" r="36" fill="#F1C26B"/>
+  <rect x="1040" y="790" width="118" height="118" rx="30" fill="#1D6E70" transform="rotate(-12 1099 849)"/>
+  <path d="M1400 120 l14 38 38 14 -38 14 -14 38 -14 -38 -38 -14 38 -14z" fill="#F1C26B"/>
+  <path d="M1490 700 l9 25 25 9 -25 9 -9 25 -9 -25 -25 -9 25 -9z" fill="#F5EFE4" opacity="0.8"/>
+
+  <!-- back resume sheet -->
+  <g transform="translate(300 122) rotate(-7 360 400)" filter="url(#hireShadow)">
+    <rect x="0" y="0" width="680" height="840" rx="34" fill="#E4D8C4" stroke="#171512" stroke-width="6"/>
+    <rect x="28" y="28" width="624" height="784" rx="22" fill="none" stroke="#171512" stroke-opacity="0.13" stroke-width="3"/>
+  </g>
+
+  <!-- main resume sheet -->
+  <g transform="translate(485 200) rotate(4 340 400)" filter="url(#hireShadow)">
+    <rect x="0" y="0" width="680" height="820" rx="34" fill="#FFFCF6" stroke="#171512" stroke-width="8"/>
+    <!-- header band -->
+    <rect x="52" y="56" width="150" height="34" rx="17" fill="#D95B43"/>
+    <circle cx="68" cy="73" r="6" fill="#FFFCF6"/>
+    <rect x="86" y="67" width="92" height="10" rx="5" fill="#FFFCF6" opacity="0.92"/>
+    <!-- avatar -->
+    <circle cx="130" cy="190" r="68" fill="#223D49"/>
+    <circle cx="130" cy="172" r="24" fill="#F1C26B"/>
+    <path d="M82 238 C 92 198 168 198 178 238 Z" fill="#F1C26B"/>
+    <!-- name lines -->
+    <rect x="238" y="148" width="284" height="26" rx="13" fill="#171512"/>
+    <rect x="238" y="192" width="200" height="15" rx="7.5" fill="#171512" opacity="0.3"/>
+    <rect x="238" y="224" width="152" height="15" rx="7.5" fill="#D95B43"/>
+    <!-- divider -->
+    <line x1="56" y1="302" x2="624" y2="302" stroke="#171512" stroke-opacity="0.16" stroke-width="3"/>
+    <!-- left column -->
+    <rect x="58" y="344" width="128" height="14" rx="7" fill="#171512" opacity="0.78"/>
+    <rect x="58" y="382" width="248" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="58" y="410" width="220" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="58" y="438" width="236" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="58" y="466" width="170" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="58" y="536" width="128" height="14" rx="7" fill="#171512" opacity="0.78"/>
+    <rect x="58" y="574" width="252" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="58" y="602" width="212" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="58" y="630" width="232" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <!-- right column skill chips -->
+    <rect x="366" y="342" width="118" height="38" rx="19" fill="#1D6E70"/>
+    <rect x="496" y="342" width="122" height="38" rx="19" fill="#E8A83B"/>
+    <rect x="366" y="396" width="152" height="38" rx="19" fill="#223D49"/>
+    <rect x="530" y="396" width="92" height="38" rx="19" fill="#D95B43"/>
+    <rect x="366" y="450" width="236" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <rect x="366" y="478" width="190" height="12" rx="6" fill="#171512" opacity="0.2"/>
+    <!-- footer -->
+    <line x1="56" y1="704" x2="624" y2="704" stroke="#171512" stroke-opacity="0.16" stroke-width="3"/>
+    <rect x="58" y="734" width="124" height="36" rx="18" fill="#223D49"/>
+    <rect x="196" y="734" width="104" height="36" rx="18" fill="#1D6E70"/>
+  </g>
+
+  <!-- floating match card (top right) -->
+  <g transform="translate(1118 176) rotate(7 190 96)" filter="url(#hireChipShadow)">
+    <rect width="380" height="192" rx="28" fill="#FFFCF6" stroke="#171512" stroke-width="7"/>
+    <circle cx="78" cy="96" r="42" fill="#1D6E70"/>
+    <path d="M58 97 l14 15 27 -32" fill="none" stroke="#FFFCF6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="146" y="56" width="164" height="18" rx="9" fill="#171512"/>
+    <rect x="146" y="92" width="194" height="12" rx="6" fill="#171512" opacity="0.22"/>
+    <rect x="146" y="118" width="146" height="12" rx="6" fill="#171512" opacity="0.22"/>
+    <rect x="146" y="146" width="84" height="22" rx="11" fill="#D95B43"/>
+  </g>
+
+  <!-- match ring card (bottom right) -->
+  <g transform="translate(1138 536) rotate(-5 160 180)" filter="url(#hireChipShadow)">
+    <rect width="320" height="360" rx="30" fill="#10323D" stroke="#0B1B23" stroke-width="7"/>
+    <circle cx="160" cy="150" r="84" fill="none" stroke="#F5EFE4" stroke-opacity="0.18" stroke-width="20"/>
+    <path d="M 160 66 A 84 84 0 0 1 233 190" fill="none" stroke="#F1C26B" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="160" cy="150" r="46" fill="#E8A83B"/>
+    <path d="M141 150 l14 15 26 -31" fill="none" stroke="#171512" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="92" y="270" width="136" height="18" rx="9" fill="#F5EFE4"/>
+    <rect x="116" y="304" width="88" height="12" rx="6" fill="#F5EFE4" opacity="0.38"/>
+  </g>
+
+  <!-- dotted pipeline from sheet to cards -->
+  <path d="M1130 620 C 1280 600 1330 470 1480 440" fill="none" stroke="#F1C26B" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 18"/>
+  <circle cx="1480" cy="440" r="10" fill="#F1C26B"/>
+  <circle cx="1320" cy="655" r="8" fill="#F5EFE4"/>
+
+  <!-- little candidate chips bottom-left -->
+  <g transform="translate(92 806) rotate(-4 130 48)" filter="url(#hireChipShadow)">
+    <rect width="260" height="96" rx="26" fill="#FFFCF6" stroke="#171512" stroke-width="7"/>
+    <circle cx="50" cy="48" r="24" fill="#D95B43"/>
+    <circle cx="50" cy="42" r="9" fill="#FFFCF6"/>
+    <path d="M33 63 C 38 49 62 49 67 63 Z" fill="#FFFCF6"/>
+    <rect x="90" y="30" width="124" height="14" rx="7" fill="#171512" opacity="0.8"/>
+    <rect x="90" y="56" width="82" height="12" rx="6" fill="#171512" opacity="0.22"/>
+  </g>
+</svg>

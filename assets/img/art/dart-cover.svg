@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="dartTitle dartDesc">
+  <title id="dartTitle">Dart King Boss key art</title>
+  <desc id="dartDesc">A crowned dartboard with flying darts, playful objects and swirling motion lines on a deep navy and teal background.</desc>
+  <defs>
+    <linearGradient id="dartBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14313B"/>
+      <stop offset="0.55" stop-color="#111F30"/>
+      <stop offset="1" stop-color="#0D1727"/>
+    </linearGradient>
+    <radialGradient id="dartGlow" cx="0.72" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#E8A83B" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#E8A83B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dartCoral" cx="0.2" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#D95B43" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#D95B43" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dartDots" width="42" height="42" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#F5EFE4" opacity="0.12"/>
+    </pattern>
+    <filter id="dartShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#04090F" flood-opacity="0.45"/>
+    </filter>
+    <filter id="dartGoldShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#04090F" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#dartBg)"/>
+  <rect width="1600" height="1000" fill="url(#dartGlow)"/>
+  <rect width="1600" height="1000" fill="url(#dartCoral)"/>
+  <rect width="1600" height="1000" fill="url(#dartDots)"/>
+
+  <!-- soft horizon shapes -->
+  <path d="M0 770 C 260 620 500 790 760 690 S 1240 650 1600 800 L1600 1000 L0 1000 Z" fill="#0B1824" opacity="0.72"/>
+  <path d="M0 880 C 340 790 620 930 930 860 S 1320 830 1600 900" fill="none" stroke="#F5E7CE" stroke-opacity="0.10" stroke-width="3"/>
+
+  <!-- sweeping motion trails -->
+  <path d="M-40 650 C 210 300 520 390 760 450" fill="none" stroke="#F1C26B" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 28" opacity="0.85"/>
+  <path d="M40 870 C 300 670 490 720 650 620" fill="none" stroke="#F5E7CE" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 22 18 22" opacity="0.3"/>
+  <path d="M-20 240 C 190 150 360 170 505 280" fill="none" stroke="#7AC3BC" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 22" opacity="0.55"/>
+
+  <!-- ring of motion behind board -->
+  <circle cx="1080" cy="540" r="438" fill="none" stroke="#F5EFE4" stroke-opacity="0.11" stroke-width="3" stroke-dasharray="3 19"/>
+  <circle cx="1080" cy="540" r="398" fill="none" stroke="#F5EFE4" stroke-opacity="0.07" stroke-width="2"/>
+
+  <!-- left playful objects -->
+  <g filter="url(#dartShadow)">
+    <!-- spring coil -->
+    <g transform="translate(210 720) rotate(-15)">
+      <path d="M0 0 C 26 -40 56 30 86 -8 C 116 -44 144 28 174 -10 C 202 -44 230 24 258 -12" fill="none" stroke="#0A1620" stroke-width="26" stroke-linecap="round"/>
+      <path d="M0 0 C 26 -40 56 30 86 -8 C 116 -44 144 28 174 -10 C 202 -44 230 24 258 -12" fill="none" stroke="#D95B43" stroke-width="14" stroke-linecap="round"/>
+    </g>
+    <!-- star -->
+    <path d="M380 178 L409 255 L491 262 L429 315 L449 395 L380 351 L311 395 L331 315 L269 262 L351 255 Z" fill="#E8A83B" stroke="#0A1620" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="380" cy="296" r="20" fill="#FFF7E8"/>
+    <circle cx="373" cy="292" r="4" fill="#101C2B"/>
+    <circle cx="387" cy="292" r="4" fill="#101C2B"/>
+  </g>
+
+  <!-- silly cube -->
+  <g transform="translate(590 780) rotate(13)">
+    <rect x="-58" y="-58" width="128" height="128" rx="24" fill="#1D6E70" stroke="#0A1620" stroke-width="10"/>
+    <rect x="-30" y="-32" width="72" height="72" rx="14" fill="#F3C76D" stroke="#0A1620" stroke-width="8"/>
+    <circle cx="-4" cy="4" r="9" fill="#101C2B"/>
+    <circle cx="24" cy="4" r="9" fill="#101C2B"/>
+    <path d="M2 24 Q 10 33 20 24" fill="none" stroke="#101C2B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- board -->
+  <g transform="rotate(-11 1080 540)" filter="url(#dartShadow)">
+    <circle cx="1080" cy="540" r="356" fill="#0A141F"/>
+    <circle cx="1080" cy="540" r="338" fill="#F5E7CE"/>
+    <circle cx="1080" cy="540" r="338" fill="none" stroke="#0D1B29" stroke-width="10"/>
+    <circle cx="1080" cy="540" r="306" fill="#1D6E70"/>
+    <!-- radial dividers -->
+    <g stroke="#0D1B29" stroke-opacity="0.28" stroke-width="4">
+      <line x1="774" y1="540" x2="1386" y2="540"/>
+      <line x1="1080" y1="234" x2="1080" y2="846"/>
+      <line x1="864" y1="324" x2="1296" y2="756"/>
+      <line x1="1296" y1="324" x2="864" y2="756"/>
+      <line x1="800" y1="444" x2="1360" y2="636"/>
+      <line x1="956" y1="268" x2="1204" y2="812"/>
+      <line x1="956" y1="812" x2="1204" y2="268"/>
+      <line x1="800" y1="636" x2="1360" y2="444"/>
+    </g>
+    <circle cx="1080" cy="540" r="262" fill="#F5E7CE"/>
+    <circle cx="1080" cy="540" r="216" fill="#D95B43"/>
+    <circle cx="1080" cy="540" r="170" fill="#F5E7CE"/>
+    <circle cx="1080" cy="540" r="126" fill="#1D6E70"/>
+    <circle cx="1080" cy="540" r="84" fill="#E8A83B"/>
+    <circle cx="1080" cy="540" r="42" fill="#F5E7CE"/>
+    <circle cx="1080" cy="540" r="18" fill="#D95B43"/>
+    <circle cx="1080" cy="540" r="338" fill="none" stroke="#0D1B29" stroke-width="10"/>
+    <circle cx="1080" cy="540" r="306" fill="none" stroke="#0D1B29" stroke-width="6" stroke-opacity="0.45"/>
+    <circle cx="1080" cy="540" r="262" fill="none" stroke="#0D1B29" stroke-opacity="0.35" stroke-width="4"/>
+    <circle cx="1080" cy="540" r="216" fill="none" stroke="#0D1B29" stroke-opacity="0.35" stroke-width="4"/>
+    <circle cx="1080" cy="540" r="170" fill="none" stroke="#0D1B29" stroke-opacity="0.35" stroke-width="4"/>
+    <circle cx="1080" cy="540" r="126" fill="none" stroke="#0D1B29" stroke-opacity="0.35" stroke-width="4"/>
+    <!-- rim studs -->
+    <g fill="#D95B43">
+      <circle cx="1080" cy="218" r="9"/><circle cx="1307" cy="612" r="9"/><circle cx="1038" cy="875" r="9"/><circle cx="766" cy="485" r="9"/>
+    </g>
+    <g fill="#223D49">
+      <circle cx="1241" cy="300" r="9"/><circle cx="1294" cy="736" r="9"/><circle cx="958" cy="802" r="9"/><circle cx="823" cy="388" r="9"/>
+    </g>
+  </g>
+
+  <!-- crown -->
+  <g transform="translate(838 150) rotate(-17 130 68)" filter="url(#dartGoldShadow)">
+    <path d="M8 132 L-6 34 Q 22 38 42 68 L 78 6 Q 104 42 116 68 L 180 22 L 164 132 Z" fill="#F1C26B" stroke="#0A1620" stroke-width="11" stroke-linejoin="round"/>
+    <rect x="12" y="108" width="150" height="36" rx="12" fill="#E8A83B" stroke="#0A1620" stroke-width="9"/>
+    <circle cx="46" cy="126" r="9" fill="#D95B43"/>
+    <circle cx="92" cy="126" r="9" fill="#1D6E70"/>
+    <circle cx="138" cy="126" r="9" fill="#F5E7CE"/>
+    <circle cx="78" cy="14" r="12" fill="#F5E7CE" stroke="#0A1620" stroke-width="7"/>
+    <circle cx="-4" cy="42" r="11" fill="#F5E7CE" stroke="#0A1620" stroke-width="7"/>
+    <circle cx="176" cy="30" r="11" fill="#F5E7CE" stroke="#0A1620" stroke-width="7"/>
+  </g>
+
+  <!-- darts -->
+  <!-- dart entering from upper-left -->
+  <g transform="rotate(24 932 520)">
+    <line x1="690" y1="520" x2="1080" y2="520" stroke="#0A1620" stroke-width="24" stroke-linecap="round"/>
+    <line x1="690" y1="520" x2="1080" y2="520" stroke="#F5E7CE" stroke-width="11" stroke-linecap="round"/>
+    <polygon points="690,520 606,468 622,520 606,572" fill="#D95B43" stroke="#0A1620" stroke-width="9" stroke-linejoin="round"/>
+    <polygon points="764,520 700,480 712,520 700,560" fill="#7AC3BC" stroke="#0A1620" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="1080" cy="520" r="16" fill="#F1C26B" stroke="#0A1620" stroke-width="8"/>
+  </g>
+  <!-- dart from upper-right -->
+  <g transform="rotate(156 1138 500)">
+    <line x1="864" y1="500" x2="1220" y2="500" stroke="#0A1620" stroke-width="22" stroke-linecap="round"/>
+    <line x1="864" y1="500" x2="1220" y2="500" stroke="#F5E7CE" stroke-width="10" stroke-linecap="round"/>
+    <polygon points="1220,500 1300,452 1286,500 1300,548" fill="#1D6E70" stroke="#0A1620" stroke-width="9" stroke-linejoin="round"/>
+    <polygon points="1152,500 1212,464 1200,500 1212,536" fill="#F1C26B" stroke="#0A1620" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="864" cy="500" r="15" fill="#D95B43" stroke="#0A1620" stroke-width="8"/>
+  </g>
+  <!-- dart from below -->
+  <g transform="rotate(-78 1092 610)">
+    <line x1="900" y1="610" x2="1196" y2="610" stroke="#0A1620" stroke-width="22" stroke-linecap="round"/>
+    <line x1="900" y1="610" x2="1196" y2="610" stroke="#F5E7CE" stroke-width="10" stroke-linecap="round"/>
+    <polygon points="900,610 824,564 838,610 824,656" fill="#E8A83B" stroke="#0A1620" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="1196" cy="610" r="15" fill="#D95B43" stroke="#0A1620" stroke-width="8"/>
+  </g>
+
+  <!-- sparkle marks -->
+  <g fill="#F5E7CE">
+    <path d="M140 150 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z" opacity="0.85"/>
+    <path d="M520 100 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z" opacity="0.55"/>
+    <path d="M1430 820 l7 19 19 7 -19 7 -7 19 -7 -19 -19 -7 19 -7z" opacity="0.7"/>
+  </g>
+  <g fill="#E8A83B">
+    <circle cx="470" cy="560" r="8" opacity="0.8"/>
+    <circle cx="670" cy="310" r="6" opacity="0.65"/>
+    <circle cx="1410" cy="360" r="10" opacity="0.7"/>
+    <circle cx="1460" cy="530" r="5" opacity="0.6"/>
+  </g>
+</svg>
