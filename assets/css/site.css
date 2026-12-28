@@ -2692,3 +2692,119 @@ ul, ol {
   }
 }
 
+/* --------------------------------------------------------------------------
+   Intro — small side experiment mention (Fidget Studio)
+   -------------------------------------------------------------------------- */
+.studio .studio-grid {
+  row-gap: clamp(24px, 3vw, 38px);
+}
+.side-experiment {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(15px, 2.4vw, 26px);
+  padding-top: clamp(18px, 2.2vw, 26px);
+  border-top: 1px dashed var(--rule-strong);
+}
+.side-thumb {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid rgba(23, 21, 18, 0.16);
+  background: #0b0a09;
+  box-shadow: 0 14px 24px -20px rgba(23, 21, 18, 0.55);
+}
+.side-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.4s var(--ease);
+}
+.side-thumb:hover img {
+  transform: scale(1.03);
+}
+.side-copy {
+  min-width: 0;
+}
+.side-copy .eyebrow {
+  margin-bottom: 5px;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+}
+.side-copy .eyebrow::before {
+  width: 5px;
+  height: 5px;
+  background: var(--gold);
+}
+.side-copy h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: clamp(1.18rem, 1.65vw, 1.42rem);
+  font-weight: 550;
+  line-height: 1.15;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+}
+.side-copy p:not(.eyebrow) {
+  margin: 0;
+  max-width: 54em;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.side-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s;
+}
+.side-link span {
+  font-size: 0.72rem;
+  color: var(--brick-deep);
+}
+.side-link:hover {
+  color: var(--brick-deep);
+  border-bottom-color: rgba(166, 64, 39, 0.35);
+}
+
+@media (max-width: 760px) {
+  .side-experiment {
+    grid-template-columns: 108px minmax(0, 1fr);
+    align-items: start;
+    gap: 13px 15px;
+  }
+  .side-thumb {
+    border-radius: 10px;
+  }
+  .side-link {
+    grid-column: 2;
+    justify-self: start;
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .side-experiment {
+    grid-template-columns: 92px minmax(0, 1fr);
+  }
+  .side-copy .eyebrow {
+    font-size: 0.54rem;
+    letter-spacing: 0.09em;
+  }
+  .side-copy p:not(.eyebrow) {
+    font-size: 0.82rem;
+    line-height: 1.55;
+  }
+}
+
