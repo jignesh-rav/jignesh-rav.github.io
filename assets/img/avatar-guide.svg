@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="avTitle avDesc">
+  <title id="avTitle">Illustrated guide avatar</title>
+  <desc id="avDesc">A friendly illustrated portrait of a smiling man with glasses and a teal jacket, surrounded by a paper plane, a sun and a dotted path back home.</desc>
+  <defs>
+    <clipPath id="avClip">
+      <circle cx="210" cy="210" r="166"/>
+    </clipPath>
+    <linearGradient id="avSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C5160"/>
+      <stop offset="1" stop-color="#1B333E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer medallion -->
+  <circle cx="210" cy="210" r="204" fill="none" stroke="#C28A2D" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="210" cy="210" r="194" fill="#FBF6EC" stroke="#171512" stroke-width="3"/>
+  <circle cx="210" cy="210" r="176" fill="none" stroke="#DCCFBB" stroke-width="2"/>
+
+  <!-- inner scene -->
+  <g clip-path="url(#avClip)">
+    <circle cx="210" cy="210" r="168" fill="url(#avSky)"/>
+
+    <!-- sun and soft shapes -->
+    <circle cx="102" cy="114" r="66" fill="#D95B43"/>
+    <circle cx="102" cy="114" r="44" fill="#E8A83B" opacity="0.9"/>
+    <circle cx="348" cy="104" r="72" fill="#2C5160" opacity="0.75"/>
+    <path d="M24 372 C 86 336 144 350 206 358 C 276 368 334 334 400 360 L 400 430 L 24 430 Z" fill="#17303A"/>
+    <path d="M24 386 C 96 356 152 374 218 376 C 290 378 340 354 400 374 L 400 430 L 24 430 Z" fill="#122731" opacity="0.8"/>
+
+    <!-- dotted route home -->
+    <path d="M44 310 C 30 236 58 164 126 132" fill="none" stroke="#F1C26B" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 15"/>
+    <path d="M246 126 C 266 110 286 100 312 96" fill="none" stroke="#F1C26B" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+    <!-- paper plane -->
+    <g transform="translate(300 74) rotate(18)">
+      <polygon points="0,14 58,0 26,24 20,44 12,26" fill="#FFF7E8" stroke="#171512" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M58 0 L20 24" fill="none" stroke="#171512" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="20,24 20,44 28,30" fill="#E5D6C0" stroke="#171512" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+
+    <!-- sparkles -->
+    <path d="M334 166 l6 17 17 6 -17 6 -6 17 -6 -17 -17 -6 17 -6z" fill="#F5EFE4" opacity="0.9"/>
+    <path d="M128 254 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z" fill="#F1C26B" opacity="0.9"/>
+    <circle cx="82" cy="206" r="4.5" fill="#F5EFE4" opacity="0.7"/>
+    <circle cx="330" cy="244" r="4" fill="#F1C26B" opacity="0.9"/>
+
+    <!-- jacket -->
+    <path d="M88 404 C 90 334 138 298 210 298 C 282 298 330 334 332 404 Z" fill="#2C5160" stroke="#171512" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M158 334 C 150 356 146 378 146 404" fill="none" stroke="#171512" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+    <path d="M262 334 C 270 356 274 378 274 404" fill="none" stroke="#171512" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- shirt and lapels -->
+    <path d="M176 300 L 210 356 L 244 300 Z" fill="#F5EFE4" stroke="#171512" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M176 300 L 151 338 L 186 332 Z" fill="#F5EFE4" stroke="#171512" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M244 300 L 269 338 L 234 332 Z" fill="#F5EFE4" stroke="#171512" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M210 344 L 210 372" fill="none" stroke="#171512" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- pocket square -->
+    <path d="M144 362 L 176 356 L 178 372 L 146 378 Z" fill="#E8A83B" stroke="#171512" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- neck -->
+    <rect x="186" y="246" width="48" height="62" rx="20" fill="#B87446" stroke="#171512" stroke-width="7"/>
+
+    <!-- ears -->
+    <circle cx="140" cy="196" r="13" fill="#C68655" stroke="#171512" stroke-width="6"/>
+    <circle cx="280" cy="196" r="13" fill="#C68655" stroke="#171512" stroke-width="6"/>
+    <path d="M137 192 Q 144 196 140 204" fill="none" stroke="#8F5634" stroke-width="4" stroke-linecap="round"/>
+    <path d="M283 192 Q 276 196 280 204" fill="none" stroke="#8F5634" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- head -->
+    <path d="M142 190 C 140 132 168 96 210 96 C 252 96 280 132 278 190 C 276 238 246 268 210 268 C 174 268 144 238 142 190 Z" fill="#C68655" stroke="#171512" stroke-width="8" stroke-linejoin="round"/>
+
+    <!-- hair -->
+    <path d="M141 186 C 128 132 158 88 212 88 C 262 88 294 130 279 186 C 270 156 252 139 226 140 C 198 141 178 156 160 176 C 153 183 148 186 141 186 Z" fill="#1C1A17" stroke="#171512" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M167 126 C 188 108 222 104 247 118" fill="none" stroke="#3B342C" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- stubble shade -->
+    <path d="M158 220 C 168 254 192 270 210 270 C 230 270 254 254 263 220 C 252 240 234 248 210 248 C 188 248 170 240 158 220 Z" fill="#1C1A17" opacity="0.16"/>
+
+    <!-- eyebrows -->
+    <path d="M163 172 Q 179 160 196 168" fill="none" stroke="#171512" stroke-width="6" stroke-linecap="round"/>
+    <path d="M224 168 Q 241 160 257 172" fill="none" stroke="#171512" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- cheeks -->
+    <ellipse cx="166" cy="224" rx="12" ry="7.5" fill="#D95B43" opacity="0.35"/>
+    <ellipse cx="254" cy="224" rx="12" ry="7.5" fill="#D95B43" opacity="0.35"/>
+
+    <!-- glasses -->
+    <rect x="156" y="178" width="48" height="37" rx="13" fill="#F5EFE4" fill-opacity="0.13" stroke="#171512" stroke-width="6"/>
+    <rect x="216" y="178" width="48" height="37" rx="13" fill="#F5EFE4" fill-opacity="0.13" stroke="#171512" stroke-width="6"/>
+    <path d="M204 195 Q 210 189 216 195" fill="none" stroke="#171512" stroke-width="6" stroke-linecap="round"/>
+    <path d="M156 193 L 139 198 M 264 193 L 281 198" fill="none" stroke="#171512" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- eyes -->
+    <circle cx="181" cy="197" r="5.5" fill="#171512"/>
+    <circle cx="239" cy="197" r="5.5" fill="#171512"/>
+    <circle cx="183" cy="195" r="1.7" fill="#FFF7E8"/>
+    <circle cx="241" cy="195" r="1.7" fill="#FFF7E8"/>
+
+    <!-- nose -->
+    <path d="M210 199 C 203 215 202 224 214 227" fill="none" stroke="#171512" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- smile -->
+    <path d="M186 238 Q 210 258 236 236" fill="none" stroke="#171512" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M200 252 Q 210 256 221 251" fill="none" stroke="#8F5634" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- chin highlight -->
+    <path d="M198 262 Q 210 266 222 262" fill="none" stroke="#F5EFE4" stroke-width="3" stroke-linecap="round" opacity="0.25"/>
+  </g>
+
+  <!-- rim -->
+  <circle cx="210" cy="210" r="167" fill="none" stroke="#171512" stroke-width="5" opacity="0.85"/>
+</svg>

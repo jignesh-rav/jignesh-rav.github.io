@@ -3,20 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page not found — Jignesh Raval</title>
-  <meta name="description" content="That page could not be found. Return to the selected work of Jignesh Raval.">
+  <title>Lost your way? — Jignesh Raval</title>
+  <meta name="description" content="Looks like you have lost your way. No problem — I will help you back to the work.">
+  <meta name="robots" content="noindex">
   <meta name="theme-color" content="#F5EFE4">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/fraunces-latin-normal-400_700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/manrope-latin-normal-400_800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css">
-  <script src="assets/js/site.js" defer></script>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/fraunces-latin-normal-400_700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-latin-normal-400_800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
 </head>
-<body class="" id="top">
+<body class="lost-page" id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-header>
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="Jignesh Raval — home">
+    <a class="brand" href="/index.html" aria-label="Jignesh Raval — home">
       <span class="brand-seal" aria-hidden="true">JR</span>
       <span class="brand-text">
         <span class="brand-name">Jignesh Raval</span>
@@ -28,24 +29,42 @@
       <span class="nav-icon-close" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
     </button>
     <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="index.html#games">Games</a>
-      <a href="index.html#finance">Financial</a>
-      <a href="index.html#education">Education &amp; Devotion</a>
-      <a href="index.html#studio">Studio</a>
+      <a href="/index.html#games">Games</a>
+      <a href="/index.html#finance">Financial</a>
+      <a href="/index.html#education">Education &amp; Devotion</a>
+      <a href="/index.html#studio">Studio</a>
       <a class="nav-cta" href="mailto:minefallheroes@gmail.com">Contact</a>
     </nav>
   </div>
 </header>
   <main id="main">
-<section class="not-found">
-  <div class="wrap">
-    <p class="eyebrow" style="justify-content:center">404 · Lost in the mine</p>
-    <h1>404</h1>
-    <h2>This page took a wrong turn.</h2>
-    <p>The address may have changed, or the page was never here. The work is a better place to start.</p>
-    <div class="contact-actions" style="margin-top: 8px">
-      <a class="btn btn--primary" href="index.html#work">See selected work <span class="arr" aria-hidden="true">→</span></a>
-      <a class="btn btn--ghost" href="index.html">Back home <span class="arr" aria-hidden="true">→</span></a>
+<section class="lost" aria-labelledby="lost-title">
+  <div class="wrap lost-grid">
+    <div class="lost-visual" data-reveal>
+      <figure class="lost-avatar">
+        <img src="/assets/img/avatar-guide.svg" width="420" height="420" alt="Illustrated avatar of Jignesh — smiling, with glasses, beside a paper plane and a dotted path.">
+      </figure>
+      <div class="lost-bubble">
+        <span class="mono">Jignesh · your guide back</span>
+        <p>“Lost? I know the way home.”</p>
+      </div>
+    </div>
+    <div class="lost-copy" data-reveal style="--reveal-delay: 90ms">
+      <p class="eyebrow">404 · A small detour</p>
+      <h1 id="lost-title">Looks like you’ve lost your <em>way.</em></h1>
+      <p class="lost-sub">No problem — I’ll help you back.</p>
+      <p class="lost-text">The page you were looking for isn’t here. It may have moved, or the link took a wrong turn. Take a breath, pick a direction, and I’ll walk you back to something useful.</p>
+      <div class="lost-actions">
+        <a class="btn btn--primary" href="/">Take me home <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="/#work">Explore the work <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="lost-directions">
+        <span class="mono">Or pick a direction</span>
+        <a class="direction-pill" href="/#games">Games <span aria-hidden="true">↗</span></a>
+        <a class="direction-pill" href="/#finance">Financial products <span aria-hidden="true">↗</span></a>
+        <a class="direction-pill" href="/#education">Education &amp; Devotion <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="lost-help">Followed a broken link from somewhere? <a href="mailto:minefallheroes@gmail.com?subject=Broken%20link%20on%20your%20site">Tell me where</a> and I’ll fix it.</p>
     </div>
   </div>
 </section>
@@ -53,7 +72,7 @@
   <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-brand">
-      <a class="brand" href="index.html" aria-label="Jignesh Raval — home">
+      <a class="brand" href="/index.html" aria-label="Jignesh Raval — home">
         <span class="brand-seal" aria-hidden="true">JR</span>
         <span class="brand-text">
           <span class="brand-name">Jignesh Raval</span>
@@ -63,11 +82,11 @@
       <p class="footer-blurb">Games, financial research tools, education and devotion, plus everyday utilities — designed, built and shipped with care from India.</p>
     </div>
     <nav class="footer-links" aria-label="Footer">
-      <a href="index.html#games">Games</a>
-      <a href="index.html#finance">Financial products</a>
-      <a href="index.html#education">Education &amp; Devotion</a>
-      <a href="index.html#studio">Intro</a>
-      <a href="index.html#craft">Under the hood</a>
+      <a href="/index.html#games">Games</a>
+      <a href="/index.html#finance">Financial products</a>
+      <a href="/index.html#education">Education &amp; Devotion</a>
+      <a href="/index.html#studio">Intro</a>
+      <a href="/index.html#craft">Under the hood</a>
       <a href="https://github.com/jignesh-rav" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="mailto:minefallheroes@gmail.com">Email</a>
     </nav>
