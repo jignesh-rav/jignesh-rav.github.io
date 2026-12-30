@@ -1,0 +1,33 @@
+# Jignesh Raval — Independent software studio
+
+> Games, financial research tools, education and devotion, and everyday utilities — designed, built and shipped with care from India.
+
+Canonical site: https://jignesh-rav.github.io/
+
+## Selected work
+
+- [Whoosh Galaxy](https://jignesh-rav.github.io/work/whoosh-galaxy.html) — paper-plane physics game for curious kids and grown-ups; closed testing, free web sample at https://whooshgalaxy.pages.dev/
+- [Minefall Heroes](https://jignesh-rav.github.io/work/minefall-heroes.html) — family-safe mining and tower-defense adventure; live on Google Play; site at https://minefallheroes.github.io/
+- [Dart King Boss](https://jignesh-rav.github.io/work/dart-king-boss.html) — quick stress-relief arcade game; built, pre-release; site coming soon at dartkings.pages.dev
+- [Mantra Saagar](https://jignesh-rav.github.io/work/mantra-saagar.html) — offline-first prayer app with 114 prayers in 17 collections, 11 scripts and 13 languages; Play launch prep
+- [HireMe](https://jignesh-rav.github.io/work/hireme.html) — next-generation recruitment platform in private development; no public site
+- [Broom Home](https://jignesh-rav.github.io/work/broom-home.html) — fast, lightweight Android TV launcher; public v17 at https://github.com/jignesh-rav/broom-home
+
+## Coming soon games
+
+- BeatMe — playful maths strategy game
+- PickCrew — friends-only cricket and football prediction app
+- Twinfang — 2–10 player browser snake knockout
+
+## Internal alpha and research — no public links
+
+- Konnect — internal Indian equity research and backtesting
+- CryptoDaily — internal paper-mode crypto research
+- PQScope — PQC readiness workspace, internal alpha
+- Aurimira — virtual atelier try-on concept, internal alpha
+
+## Other
+
+- Fidget Studio — small browser fidget-toy playground at https://fidgetstudio.pages.dev/
+- Contact: minefallheroes@gmail.com
+- GitHub: https://github.com/jignesh-rav

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://jignesh-rav.github.io/sitemap.xml
